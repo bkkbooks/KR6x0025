@@ -1,0 +1,11 @@
+canonical_identifier: bkk:krp/KR6x0025/bkk/v1/markers/8
+seq: 8
+markers:
+  front: []
+  body:
+  - {type: 其他, offset: 0, content: 第八品　正勤分別, id: KR6x0025_N_008-mulu-1, level: '1'}
+  - {type: 其他, offset: 7, content: 一　經分別, id: KR6x0025_N_008-mulu-2, level: '2'}
+  - {type: 其他, offset: 1021, content: 二　對法分別, id: KR6x0025_N_008-mulu-3, level: '2'}
+  - {type: 其他, offset: 2303, content: 三　問分, id: KR6x0025_N_008-mulu-4, level: '2'}
+  back: []
+hash: sha256:a6af5af02e436a5fa89ef87910493fa937d3c9cc4a3209d223c23d32911a2d5f

@@ -1,0 +1,10 @@
+canonical_identifier: bkk:krp/KR6x0025/bkk/v1/markers/14
+seq: 14
+markers:
+  front: []
+  body:
+  - {type: 其他, offset: 0, content: 第十四品　學處分別, id: KR6x0025_N_014-mulu-1, level: '1'}
+  - {type: 其他, offset: 8, content: 一　對法分別, id: KR6x0025_N_014-mulu-2, level: '2'}
+  - {type: 其他, offset: 2679, content: 二　問分, id: KR6x0025_N_014-mulu-3, level: '2'}
+  back: []
+hash: sha256:ddb0ed27f5175bb8023da98be2f0f31ec8b9817cd12f379c5665b07f3aa226dd

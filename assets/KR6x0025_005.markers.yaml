@@ -1,0 +1,10 @@
+canonical_identifier: bkk:krp/KR6x0025/bkk/v1/markers/5
+seq: 5
+markers:
+  front: []
+  body:
+  - {type: 其他, offset: 0, content: 第五品　根分別, id: KR6x0025_N_005-mulu-1, level: '1'}
+  - {type: 其他, offset: 6, content: 一　對法分別, id: KR6x0025_N_005-mulu-2, level: '2'}
+  - {type: 其他, offset: 897, content: 二　問分, id: KR6x0025_N_005-mulu-3, level: '2'}
+  back: []
+hash: sha256:9f2900bb7152ebeb46d69d46e060867f02de2e35a063efee6afb04c2199b7f54
